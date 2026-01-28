@@ -1,0 +1,6 @@
+  bug-fix-revert d5babda Fix typo: add colon after Output
+  bug-fix-typo   d5babda Fix typo: add colon after Output
+* main           d5babda [origin/main: ahead 1] Fix typo: add colon after Output
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/bug-fix-typo d5babda Fix typo: add colon after Output
+  remotes/origin/main         ad95b0a Create close_pr.yml

@@ -1,0 +1,30 @@
+curl -s https://api.github.com/repos/ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub/pulls/4711
+{
+  "number": 4711,
+  "state": "closed",
+  "title": "Bug fix typo",
+  "user": {
+    "login": "le0nardomartins"
+  },
+  "head": {
+    "label": "le0nardomartins:bug-fix-typo",
+    "ref": "bug-fix-typo",
+    "repo": {
+      "name": "github-final-project",
+      "full_name": "le0nardomartins/github-final-project",
+      "fork": true,
+      "html_url": "https://github.com/le0nardomartins/github-final-project"
+    }
+  },
+  "base": {
+    "label": "ibm-developer-skills-network:main",
+    "ref": "main",
+    "repo": {
+      "name": "mcino-Introduction-to-Git-and-GitHub",
+      "full_name": "ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub"
+    }
+  },
+  "merged": false,
+  "mergeable": true,
+  "changed_files": 0
+}
